@@ -47,49 +47,49 @@
     "name": "Adol",
     "type": "toggle",
     "img": "images/items/Adol.png",
-    "codes": "castaway_count, Adol"
+    "codes": "playable_castaway, Adol"
   },
   {
     "name": "Laxia",
     "type": "toggle",
     "img": "images/items/Laxia.png",
-    "codes": "castaway_count, Laxia"
+    "codes": "playable_castaway, Laxia"
   },
   {
     "name": "Sahad",
     "type": "toggle",
     "img": "images/items/Sahad.png",
-    "codes": "castaway_count, Sahad"
+    "codes": "playable_castaway, Sahad"
   },
   {
     "name": "Hummel",
     "type": "toggle",
     "img": "images/items/Hummel.png",
-    "codes": "castaway_count, Hummel"
+    "codes": "playable_castaway, Hummel"
   },
   {
     "name": "Ricotta",
     "type": "toggle",
     "img": "images/items/Ricotta.png",
-    "codes": "castaway_count, Ricotta"
+    "codes": "playable_castaway, Ricotta"
   },
   {
     "name": "Dana",
     "type": "toggle",
     "img": "images/items/Dana.png",
-    "codes": "castaway_count, Dana"
+    "codes": "playable_castaway, Dana"
   },
   {
     "name": "Gratika",
     "type": "toggle",
     "img": "images/items/Gratika.png",
-    "codes": "castaway_count, Gratika"
+    "codes": "playable_castaway, Gratika"
   },
   {
     "name": "Luminous",
     "type": "toggle",
     "img": "images/items/Luminous.png",
-    "codes": "castaway_count, Luminous"
+    "codes": "playable_castaway, Luminous"
   },
   {
     "name": "Dina",

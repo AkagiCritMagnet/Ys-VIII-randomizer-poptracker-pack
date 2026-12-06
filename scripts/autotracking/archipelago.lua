@@ -313,7 +313,11 @@ function onItem(index, item_id, item_name, player_number)
         end
     end
     Tracker:FindObjectForCode("recipes").AcquiredCount = Tracker:ProviderCountForCode("recipe_books")+1
-    Tracker:FindObjectForCode("Castaways").AcquiredCount = Tracker:ProviderCountForCode("castaway_count")
+    if Tracker:ProviderCountForCode("playable_castaway")>6 then
+        Tracker:FindObjectForCode("Castaways").AcquiredCount = Tracker:ProviderCountForCode("castaway_count")+6
+    else
+        Tracker:FindObjectForCode("Castaways").AcquiredCount = Tracker:ProviderCountForCode("castaway_count")+Tracker:ProviderCountForCode("playable_castaway")
+    end
 end
 
 
