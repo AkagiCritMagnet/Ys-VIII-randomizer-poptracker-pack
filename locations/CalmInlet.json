@@ -8,7 +8,7 @@
       {
         "name": "Fight Silvia",
         "visibility_rules": ["silvia_fight"],
-		    "access_rules": ["Silvia"],
+		    "access_rules": ["Silvia, ^$isCombatLogic|Silvia"],
         "sections":[
           {
             "name": "Silvia's Skill 1"
@@ -278,23 +278,23 @@
 // Interceptions 2, 3, 5, 7, 9
 	  {
         "name": "Agents of the Sea",
-          "access_rules":["$intercept_access|1"]
+          "access_rules":["$intercept_access|1, ^$isCombatLogic|65"]
       },
 	  {
         "name": "Tyrant's Invading Army",
-          "access_rules":["$intercept_access|1"]
+          "access_rules":["$intercept_access|1, ^$isCombatLogic|90"]
       },
 	  {
         "name": "Agents of the Deep Sea",
-          "access_rules":["$intercept_access|2"]
+          "access_rules":["$intercept_access|2, ^$isCombatLogic|210"]
       },
 	  {
         "name": "Creeping Beasts of Yore",
-          "access_rules":["$intercept_access|2"]
+          "access_rules":["$intercept_access|2, ^$isCombatLogic|210"]
       },
 	  {
         "name": "Wisened Onslaught",
-          "access_rules":["$intercept_access|3"]
+          "access_rules":["$intercept_access|3, ^$isCombatLogic|210"]
       }	  
 	  
  

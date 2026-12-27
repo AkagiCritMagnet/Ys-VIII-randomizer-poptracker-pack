@@ -250,6 +250,27 @@
     ]
   },
 
+  {
+    "name": "Progressive Shop Rank",
+    "type": "progressive",
+    "codes": "Kathleen",
+    "overlay_background": "#000000",
+    "stages": [
+      {
+      "img": "images/items/Kathleen.png", 
+      "codes":"castaway_count"},
+      {"img": "images/items/Kathleen.png", "img_mods": "overlay|images/items/2.png"},
+      {"img": "images/items/Kathleen.png", "img_mods": "overlay|images/items/3.png"},
+      {"img": "images/items/Kathleen.png", "img_mods": "overlay|images/items/4.png"},
+      {"img": "images/items/Kathleen.png", "img_mods": "overlay|images/items/5.png"},
+      {"img": "images/items/Kathleen.png", "img_mods": "overlay|images/items/6.png"},
+      {"img": "images/items/Kathleen.png", "img_mods": "overlay|images/items/7.png"}
+      
+    ]
+  },
+
+
+
 
   {
     "name": "Captain Barbatos",
@@ -260,11 +281,6 @@
     "name": "Little Paro",
     "type": "toggle",
     "codes": "castaway_count, Little Paro"
-  },
-  {
-    "name": "Kathleen",
-    "type": "toggle",
-    "codes": "castaway_count, Kathleen"
   },
   {
     "name": "Alison",

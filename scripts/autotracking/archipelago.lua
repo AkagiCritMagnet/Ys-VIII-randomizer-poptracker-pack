@@ -9,6 +9,7 @@ if (string.find(Tracker.ActiveVariantUID,"small")) then
 end
 
 require("scripts/autotracking/map_mapping")
+require("scripts/autotracking/difficulty_mapping")
 
 
 CUR_INDEX = -1
@@ -257,6 +258,10 @@ function onClear(slot_data)
             Tracker:FindObjectForCode("DungeonRandomized").Active = true
         else Tracker:FindObjectForCode("DungeonRandomized").Active = false
         end
+    end
+
+    if slot_data["options"]['battle_logic'] then
+        Tracker:FindObjectForCode("Battle_Logic").CurrentStage = slot_data["options"]['battle_logic']
     end
 
     

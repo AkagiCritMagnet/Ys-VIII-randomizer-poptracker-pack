@@ -80,6 +80,7 @@
       },
       {
         "name": "Mephorash",
+        "access_rules": "^$isCombatLogic|Mephorash",
         "visibility_rules": ["mephorash_fight"],
         "sections":[
           {

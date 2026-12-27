@@ -116,6 +116,7 @@
       },
 	  {
         "name": "Serpentus Boss Fight",
+        "access_rules": "^$isCombatLogic|Serpentus",
         "sections":[
           {
             "name": "Serpentus' Skill 1"
@@ -135,6 +136,7 @@
       },
 	  {
         "name": "Grip Gloves on corpse",
+        "access_rules": "@Towering Coral Forest1/Serpentus Boss Fight",
         "sections":[{}],
         "map_locations": [
           {
@@ -144,24 +146,11 @@
 			      "size": 30
           }
         ]
-      }
-	   
-	  
- 
-    ]
-  },
-  {
-    "name": "Towering Coral Forest Rainbow Falls",
-    "access_rules": ["@Towering Coral Forest1, Grip_Gloves", 
-                     "@Towering Coral Forest2, Grip_Gloves", 
-                     "landmark_sanity, rainbow_falls"],
-    "chest_unopened_img": "images/items/chest_closed.png",
-    "chest_opened_img": "images/items/chest_opened.png",
-	  "children": [
+      },
       {
         "name": "TCF upper chest 3",
         "sections":[{
-          "access_rules": []
+          "access_rules": ["Grip_Gloves, @Towering Coral Forest1/Serpentus Boss Fight"]
         }],
         "map_locations": [
           {
@@ -171,7 +160,20 @@
 			      "size": 30
           }
          ]
-      },
+      }
+	   
+	  
+ 
+    ]
+  },
+  {
+    "name": "Towering Coral Forest Rainbow Falls",
+    "access_rules": ["@Towering Coral Forest1/Serpentus Boss Fight, Grip_Gloves", 
+                     "@Towering Coral Forest2, Grip_Gloves", 
+                     "landmark_sanity, rainbow_falls"],
+    "chest_unopened_img": "images/items/chest_closed.png",
+    "chest_opened_img": "images/items/chest_opened.png",
+	  "children": [
 	  {
         "name": "TCF upper chest 4",
         "sections":[{
@@ -248,8 +250,8 @@
   {
     "name": "Towering Coral Forest2",
     "access_rules": ["@Towering Coral Forest Rainbow Falls, Grip_Gloves", 
-                     "@Roaring Seashore beach, $hasnot|DungeonRandomized",
-                     "DungeonRandomized, ToweringCoralForestBack"],
+                     "@Roaring Seashore beach, ^$isCombatLogic|Clareon, $hasnot|DungeonRandomized",
+                     "DungeonRandomized, ^$isCombatLogic|Clareon, ToweringCoralForestBack"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
 	  "children": [
@@ -327,7 +329,7 @@
       },
 	  {
         "name": "Clareon Boss Fight",
-        "access_rules": [],
+        "access_rules": ["^$isCombatLogic|Clareon"],
         "sections":[
           {
             "name":"Clareon's Skill 1"

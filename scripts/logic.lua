@@ -85,3 +85,52 @@ function access_final_boss()
 end
 
 
+
+require("scripts/autotracking/difficulty_mapping")
+
+function isCombatLogic(arg)
+
+	if Tracker:FindObjectForCode("Battle_Logic").CurrentStage == 0 then
+		return true
+	end
+
+
+	local difficulty_goal = 0
+	if BOSS_DIFF_MAPPING[arg] then
+		difficulty_goal = BOSS_DIFF_MAPPING[arg]
+	else 
+		difficulty_goal = tonumber(arg)
+	end
+
+
+	local difficulty_scale = EASY_DIFF
+
+	if Tracker:FindObjectForCode("Battle_Logic").CurrentStage == 2 then
+		difficulty_scale = NORMAL_DIFF
+		else if Tracker:FindObjectForCode("Battle_Logic").CurrentStage == 3 then
+		difficulty_scale = HARD_DIFF
+		end
+	end
+
+	local diff_threshold = 0
+	local shop_rank_goal = 0
+	local playable_goal = 0
+
+	for i, v in pairs(difficulty_scale) do
+		if (i<=difficulty_goal and i>=diff_threshold) then
+			diff_threshold = i
+			playable_goal = difficulty_scale[i][1]
+			shop_rank_goal = difficulty_scale[i][2]	
+		end	
+	end
+
+	--print (difficulty_goal, diff_threshold, playable_goal, shop_rank_goal)
+
+	if Tracker:FindObjectForCode("Kathleen").CurrentStage>=shop_rank_goal and Tracker:ProviderCountForCode("playable_castaway")>=playable_goal then
+		return true
+	else
+		return AccessibilityLevel.SequenceBreak
+	end
+end
+
+

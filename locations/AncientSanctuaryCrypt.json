@@ -93,6 +93,7 @@
       },
 	    {
         "name": "ASC F1 chest 8",
+        "access_rules": "^$isCombatLogic|1000",
         "sections": [{}],
         "map_locations": [
           {
@@ -110,7 +111,7 @@
   
   {
     "name": "Ancient Sanctuary Crypt F2",
-    "access_rules": ["@Ancient Sanctuary Crypt F1"],
+    "access_rules": ["@Ancient Sanctuary Crypt F1, ^$isCombatLogic|1000"],
 	  "visibility_rules": ["FSC Access"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
@@ -641,6 +642,7 @@
       },
 	    {
         "name": "Melaiduma Boss Fight",
+        "access_rules": "^$isCombatLogic|Melaiduma",
 		    "sections": [{}],
         "map_locations": [
           {
@@ -653,6 +655,7 @@
       },
 	    {
         "name": "Ancient Sanctuary Crypt final chest",
+        "access_rules": "^$isCombatLogic|Melaiduma",
 		    "sections": [{}],
         "map_locations": [
           {

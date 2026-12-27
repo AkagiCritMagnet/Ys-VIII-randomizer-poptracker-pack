@@ -68,6 +68,7 @@
       },
 	    {
         "name": "Coelacantos Boss Fight",
+        "access_rules": "^$isCombatLogic|Coelacantos",
         "sections": [
           {
             "name": "Coelacantos' Skill 1"
@@ -87,6 +88,7 @@
       },
 	    {
         "name": "Archeozoic Chasm bottom chest 4",
+        "access_rules": "^$isCombatLogic|Coelacantos",
         "sections": [{}],
         "map_locations": [
           {
@@ -205,6 +207,7 @@
       },
       {
         "name": "Final Room",
+        "access_rules": "^$isCombatLogic|Oceanus",
         "sections":[
         {
           "name": "Oceanus Boss Fight" 

@@ -3,7 +3,7 @@
     "name": "Eroded Valley1",
     "access_rules": ["@Beast Hills north, $hasnot|DungeonRandomized",
                      "DungeonRandomized, ErodedValleyFront", 
-                     "@Eroded Valley2", 
+                     "@Eroded Valley2, ^$isCombatLogic|Lonbrigius", 
                      "landmark_sanity, indigo_mineral_vein"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
@@ -155,6 +155,7 @@
 		},
     {
       "name": "Mid-Boss Room",
+      "access_rules": "^$isCombatLogic|Lonbrigius",
       "sections":[
         {
         "name": "Lombrigius' Skill 1"
@@ -198,12 +199,12 @@
   },
   {
     "name": "Eroded Valley2",
-    "access_rules": ["@Eroded Valley1, Glow_Stone", 
-                     "@Sunrise Beach, Glow_Stone, $hasnot|DungeonRandomized",
-                     "@Eroded Valley1, ^$canSB", 
-                     "@Sunrise Beach, ^$canSB, $hasnot|DungeonRandomized",
-                     "DungeonRandomized, ErodedValleyBack, Glow_Stone",
-                     "DungeonRandomized, ErodedValleyBack, ^$canSB"],
+    "access_rules": ["@Eroded Valley1/Mid-Boss Room, Glow_Stone", 
+                     "@Sunrise Beach, ^$isCombatLogic|Gargantula, Glow_Stone, $hasnot|DungeonRandomized",
+                     "@Eroded Valley1/Mid-Boss Room, ^$canSB", 
+                     "@Sunrise Beach, ^$isCombatLogic|Gargantula, ^$canSB, $hasnot|DungeonRandomized",
+                     "DungeonRandomized, ^$isCombatLogic|Gargantula, ErodedValleyBack, Glow_Stone",
+                     "DungeonRandomized, ^$isCombatLogic|Gargantula, ErodedValleyBack, ^$canSB"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
     "children": [
@@ -293,6 +294,7 @@
 		},
 	  {
         "name": "Gargantula Boss Fight",
+        "access_rules": "^$isCombatLogic|Gargantula",
         "sections":[
           {
             "name": "Kill it with fire"

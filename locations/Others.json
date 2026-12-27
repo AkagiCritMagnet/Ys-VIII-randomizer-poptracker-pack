@@ -1,7 +1,7 @@
 [
   {
     "name": "Sunrise Beach",
-    "access_rules": ["@Eroded Valley2, $hasnot|DungeonRandomized",
+    "access_rules": ["@Eroded Valley2/Gargantula Boss Fight, $hasnot|DungeonRandomized",
                      "DungeonRandomized, SunriseBeach",
                      "landmark_sanity, beached_remains"],
     "chest_unopened_img": "images/items/chest_closed.png",
@@ -30,7 +30,7 @@
   
   {
     "name": "Odd Rock Coast",
-    "access_rules": ["@Schlamm Jungle2, Floating_Shoes, Dina, $hasnot|DungeonRandomized",
+    "access_rules": ["@Schlamm Jungle2/Laspisus Boss Fight, $hasnot|DungeonRandomized",
                      "DungeonRandomized, OddRockCoast"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
@@ -58,7 +58,7 @@
                      "@Titis Primeval Forest, Dana, $hasnot|DungeonRandomized", 
                      "@Vista Ridge, $hasnot|DungeonRandomized",
                      "DungeonRandomized, TempleoftheGreatTreeFront",
-                     "DungeonRandomized, TempleoftheGreatTreeBack"],
+                     "DungeonRandomized, ^$isCombatLogic|Brachion, TempleoftheGreatTreeBack"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
     "item_count": 1,
@@ -72,17 +72,19 @@
         "name": "Pot in Dana's room"
       },
 	    {
-        "name": "Brachion's Skill 1"
+        "name": "Brachion's Skill 1",
+        "access_rules": "^$isCombatLogic|Brachion"
       },
       {
-        "name": "Brachion's Skill 2"
+        "name": "Brachion's Skill 2",
+        "access_rules": "^$isCombatLogic|Brachion"
       }
     ]
   },
 
   {
     "name": "Temple of the Great Tree Garden",
-    "access_rules": ["@Temple of the Great Tree, $hasnot|DungeonRandomized", 
+    "access_rules": ["@Temple of the Great Tree/Brachion's Skill 1, $hasnot|DungeonRandomized", 
                      "DungeonRandomized, TempleoftheGreatTreeGarden"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
@@ -107,8 +109,8 @@
 
   {
     "name": "Octus Overlook",
-    "access_rules": ["$access_octus, @Temple of the Great Tree Garden, $hasnot|DungeonRandomized",
-                     "DungeonRandomized, OctusOverlookFront"]
+    "access_rules": ["$access_octus, @Temple of the Great Tree Garden, $hasnot|DungeonRandomized, ^$isCombatLogic|700",
+                     "DungeonRandomized, ^$isCombatLogic|700, OctusOverlookFront"]
   },
 
   {
@@ -156,10 +158,12 @@
       },
       {
         "name": "Psyche Ura's Skill 1",
+        "access_rules": "^$isCombatLogic|Psyche Ura",
         "visibility_rules": ["$hasnot|Psyches_toggle"]
       },
       {
         "name": "Psyche Ura's Skill 2",
+        "access_rules": "^$isCombatLogic|Psyche Ura",
         "visibility_rules": ["$hasnot|Psyches_toggle"]
       }
 
@@ -190,10 +194,12 @@
       },
 	    {
         "name": "Psyche Hydra's Skill 1",
+        "access_rules": "^$isCombatLogic|Psyche Hydra",
 		    "visibility_rules": ["$hasnot|Psyches_toggle"]
       },
       {
         "name": "Psyche Hydra's Skill 2",
+        "access_rules": "^$isCombatLogic|Psyche Hydra",
 		    "visibility_rules": ["$hasnot|Psyches_toggle"]
       }
 
@@ -227,10 +233,12 @@
       },
 	    {
         "name": "Psyche Minos' Skill 1",
+        "access_rules": "^$isCombatLogic|Psyche Minos",
 		    "visibility_rules": ["$hasnot|Psyches_toggle"]
       },
       {
         "name": "Psyche Minos' Skill 2",
+        "access_rules": "^$isCombatLogic|Psyche Minos",
 		    "visibility_rules": ["$hasnot|Psyches_toggle"]
       }
 
@@ -263,10 +271,12 @@
       },
 	    {
         "name": "Psyche Nestor's Skill 1",
+        "access_rules": "^$isCombatLogic|Psyche Nestor",
 		    "visibility_rules": ["$hasnot|Psyches_toggle"]
       },
       {
         "name": "Psyche Nestor's Skill 2",
+        "access_rules": "^$isCombatLogic|Psyche Nestor",
 		    "visibility_rules": ["$hasnot|Psyches_toggle"]
       }
 
@@ -306,7 +316,7 @@
       },
 	  {
         "name": "Final Boss",
-		"access_rules": ["$access_final_boss", "Untouchable, @Ancient Sanctuary Crypt Final Layer/Melaiduma Boss Fight"],
+		"access_rules": ["$access_final_boss, ^$isCombatLogic|Final Boss", "Untouchable, @Ancient Sanctuary Crypt Final Layer/Melaiduma Boss Fight, ^$isCombatLogic|Final Boss"],
 		"chest_unopened_img": "images/items/chest_closed.png",
 		"chest_opened_img": "images/items/chest_opened.png"
       }

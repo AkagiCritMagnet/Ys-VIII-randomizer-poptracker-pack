@@ -58,6 +58,7 @@
 	  
 	    {
         "name": "Nameless Coast chest 4",
+        "access_rules": "@Nameless Coast south/Bosses/Avalodragil Skill",
         "sections":[{}],
         "map_locations": [
           {
@@ -74,22 +75,23 @@
         "name": "Bosses",
         "sections":[
           {
-            "name": "Avalodragil Skill"
+            "name": "Avalodragil Skill",
+            "access_rules": "^$isCombatLogic|Avalodragil"
           },
           {
             "name": "Sahad Join"
           },
           {
             "name": "Nameless Ripper's Skill 1",
-            "access_rules": "@Odd Rock Coast/Find Licht"
+            "access_rules": ["^$isCombatLogic|Kiergaard Weissman, @Odd Rock Coast/Find Licht"]
           },
           {
             "name": "Nameless Ripper's Skill 2",
-            "access_rules": "@Odd Rock Coast/Find Licht"
+            "access_rules": ["^$isCombatLogic|Kiergaard Weissman, @Odd Rock Coast/Find Licht"]
           },
           {
             "name": "Quina Join",
-            "access_rules": "@Odd Rock Coast/Find Licht"
+            "access_rules": ["^$isCombatLogic|Kiergaard Weissman, @Odd Rock Coast/Find Licht"]
           }
         ],
         "map_locations": [

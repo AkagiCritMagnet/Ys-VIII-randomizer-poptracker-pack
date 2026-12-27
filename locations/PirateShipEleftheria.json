@@ -1,7 +1,7 @@
 [
   {
     "name": "Pirate Ship Eleftheria1",
-    "access_rules": ["@East Coast Cave, Archaeopteryx_Wing, ship_log"],
+    "access_rules": ["@East Coast Cave/East Coast Cave chest 3/, ship_log"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
     "children": [
@@ -296,6 +296,7 @@
       },
       {
         "name": "Ship Deck",
+        "access_rules": "^$isCombatLogic|Pirate Revenant",
         "sections": [
             {
               "name": "Pirate Revenant Boss Fight"

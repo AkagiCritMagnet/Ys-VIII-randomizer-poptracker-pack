@@ -59,11 +59,11 @@
                 "content": [
                     {
                         "type": "itemgrid",
-                        "item_margin": "1, 1",
+                        "item_margin": "0, 1",
                         "h_alignment": "left",
-						"item_size": 40,
+						"item_size": 34,
                         "rows": [
-                            ["Dina", "Euron", "Austin", "Silvia", "Castaways"]
+                            ["Dina", "Euron", "Austin", "Silvia", "Kathleen", "Castaways"]
                         ]
                     }
                 ]

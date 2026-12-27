@@ -179,5 +179,19 @@
     "type": "toggle",
     "img": "images/options/DisplayDungeonsEntrances.png",
     "codes": "DungeonEntrancesVisibility"
+  },
+
+  {
+    "name": "Battle Logic",
+    "codes": "Battle_Logic",
+    "type": "progressive",
+    "stages": [
+      {"disabled_img": "images/options/BLnone.png",
+      "img": "images/options/BLeasy.png"},
+      {"img": "images/options/BLnormal.png"},
+      {"img": "images/options/BLhard.png"}
+    ]
   }
+
+
 ]

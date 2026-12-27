@@ -55,6 +55,7 @@
       },
 	  	{
         "name": "Byfteriza Boss Fight",
+        "access_rules": ["$isCombatLogic|Byfteriza"],
         "sections":[
           {
             "name": "Captain Barbaros Join"

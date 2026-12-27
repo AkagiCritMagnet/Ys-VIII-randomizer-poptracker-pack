@@ -92,6 +92,7 @@
 		},
 	  {
         "name": "Exmetal Boss Fight",
+        "access_rules": "^$isCombatLogic|Exmetal",
         "sections": [
           {
             "name": "Exmetal's Skill 1"
@@ -111,6 +112,7 @@
 		},
 	  {
         "name": "Baja Tower Hallway 1-2 chest",
+        "access_rules": "^$isCombatLogic|Exmetal",
         "sections": [{}],
         "map_locations": [
           {
@@ -217,6 +219,7 @@
 		},
     {
       "name": "Top of the Tower",
+      "access_rules": "^$isCombatLogic|Carveros",
       "sections":[
         {
         "name": "Carveros' Skill 1"

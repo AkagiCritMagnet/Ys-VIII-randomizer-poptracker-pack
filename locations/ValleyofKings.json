@@ -130,7 +130,6 @@
 	  {
         "name": "VoK upper lvl chest 4",
         "sections":[{
-          "access_rules": ["Purifying_Bell"]
         }],
         "map_locations": [
           {
@@ -143,7 +142,7 @@
       },
 	  {
         "name": "Doxa Griel Boss Fight",
-        "access_rules": ["Purifying_Bell"],
+        "access_rules": ["Purifying_Bell, ^$isCombatLogic|Doxa Griel"],
         "sections":[
           {
             "name": "Doxa Griel's Skill 1"
@@ -273,6 +272,7 @@
       },
 	  {
         "name": "Basileus Boss Fight",
+        "access_rules": ["^$isCombatLogic|Basileus"],
         "sections":[
           {
             "name": "Kill Basileus"
@@ -296,7 +296,7 @@
 	  {
         "name": "Mistilteinn cutscene",
         "sections":[{
-          "access_rules": ["$has|Psyches|4"]
+          "access_rules": ["$has|Psyches|4, @Valley of Kings2/Basileus Boss Fight"]
         }],
         "map_locations": [
           {

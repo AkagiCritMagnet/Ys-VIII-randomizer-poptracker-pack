@@ -7,16 +7,15 @@
       "type": "tabbed",
       "tabs": [
         {
-          "title": "Mode and Goal",
+          "title": "Goal",
           "content": [
             {
               "type": "itemgrid",
               "item_h_alignment": "left",
               "item_size": "400, 33",
               "rows": [
-				[ "PastDanaMode" ],
-				[],
-                [ "Escape" ],
+				[ "Escape" ],
+        [],
 				[ "Untouchable" ],
 				[],
 				[ "Castaways_toggle" ],
@@ -51,7 +50,8 @@
 				[ "FSC access" ],
 				[ "NorthSideOpen" ],
 				[ "landmark_sanity" ],
-        [ "DungeonRandomized" ]
+        [ "DungeonRandomized" ],
+        [ "Battle_Logic"]
 				
 				
 

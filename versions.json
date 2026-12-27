@@ -1,6 +1,12 @@
 {
 	"versions": [
 		{
+			"package_version": "2.6",
+			"download_url": "https://github.com/AkagiCritMagnet/Ys-VIII-randomizer-poptracker-pack/releases/download/v2.6/Ys.8.pack.zip",
+			"sha256": "d736327b0ec06f45fe1f5f21190c74441e3bc00e0a5080be03e6dca3d3c4ebe0",
+			"changelog": ["Fixed Dungeon entrance rando tracking"]
+		},
+		{
 			"package_version": "2.5",
 			"download_url": "https://github.com/AkagiCritMagnet/Ys-VIII-randomizer-poptracker-pack/releases/download/v2.5/Ys.8.pack.zip",
 			"sha256": "4c8ef6b7a9d7a4eab00051ec38516cb1f9d9d9886486b7c10f28c4195e6ae7c3",

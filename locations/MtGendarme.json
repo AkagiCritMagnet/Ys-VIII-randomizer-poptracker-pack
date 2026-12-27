@@ -3,7 +3,7 @@
     "name": "Mt Gendarme1",
     "access_rules": ["@Primordial Passage, $hasnot|DungeonRandomized",
                      "DungeonRandomized, MtGendarmeFront", 
-                     "@Mt Gendarme2"],
+                     "@Mt Gendarme2, ^$isCombatLogic|Avalodragil 2"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
     "children": [
@@ -129,6 +129,7 @@
       },
 	  {
         "name": "Avalodragil Second Fight",
+        "access_rules": "^$isCombatLogic|Avalodragil 2",
         "sections":[
           {
             "name": "Ricotta Join"
@@ -155,9 +156,9 @@
   },
   {
     "name": "Mt Gendarme2",
-    "access_rules": ["@Mt Gendarme1",
-                     "@Mountain Pinnacle Trail, $hasnot|DungeonRandomized",
-                     "DungeonRandomized, MtGendarmeTop"],
+    "access_rules": ["@Mt Gendarme1/Avalodragil Second Fight",
+                     "@Mountain Pinnacle Trail, ^$isCombatLogic|Giasburn, $hasnot|DungeonRandomized",
+                     "DungeonRandomized, ^$isCombatLogic|Giasburn, MtGendarmeTop"],
     "chest_unopened_img": "images/items/chest_closed.png",
     "chest_opened_img": "images/items/chest_opened.png",
     "children": [
@@ -199,6 +200,7 @@
       },
 	  {
         "name": "Giasburn Boss Fight",
+        "access_rules": "^$isCombatLogic|Giasburn",
         "sections":[
           {
             "name": "Giasburn's Skill 1"

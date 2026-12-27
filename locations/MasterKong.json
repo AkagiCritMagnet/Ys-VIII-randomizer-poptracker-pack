@@ -9,7 +9,7 @@
       {
         "name": "Roaring Seashore training",
         "sections":[{
-          "access_rules":["@Roaring Seashore up, Ricotta"]
+          "access_rules":["@Roaring Seashore up, Ricotta, ^$isCombatLogic|400"]
         }],
         "map_locations": [
           {
@@ -23,19 +23,19 @@
 	  {
         "name": "Sunrise Beach training",
         "sections":[{
-          "access_rules":["@Master Kong Trainings/Roaring Seashore training, @Sunrise Beach , Sahad"]
+          "access_rules":["@Master Kong Trainings/Roaring Seashore training, @Sunrise Beach , Sahad, ^$isCombatLogic|450"]
         }]
       },
 	  {
         "name": "Odd Rock Coast training",
         "sections":[{
-          "access_rules":["@Master Kong Trainings/Sunrise Beach training/, @Schlamm Jungle2, Floating_Shoes, Dana, Dina"]
+          "access_rules":["@Master Kong Trainings/Sunrise Beach training/, @Schlamm Jungle2, Floating_Shoes, Dana, Dina, ^$isCombatLogic|500"]
         }]
       },
 	  {
         "name": "Mt Gendarme summit training",
         "sections":[{
-          "access_rules":["@Master Kong Trainings/Odd Rock Coast training/, @Mt Gendarme2, Laxia"]
+          "access_rules":["@Master Kong Trainings/Odd Rock Coast training/, @Mt Gendarme2, Laxia, ^$isCombatLogic|500"]
         }],
         "map_locations": [
           {
@@ -49,7 +49,7 @@
 	  {
         "name": "Pangaia Plains training",
         "sections":[{
-          "access_rules":["@Master Kong Trainings/Mt Gendarme summit training/, Hummel"]
+          "access_rules":["@Master Kong Trainings/Mt Gendarme summit training/, Hummel, ^$isCombatLogic|520"]
         }],
         "map_locations": [
           {
@@ -62,7 +62,7 @@
       },
 	  {
         "name": "Vista Ridge training",
-        "access_rules":["@Master Kong Trainings/Pangaia Plains training/, @Temple of the Great Tree, Adol"],
+        "access_rules":["@Master Kong Trainings/Pangaia Plains training/, @Temple of the Great Tree, Adol, ^$isCombatLogic|600"],
         "sections":[
           {
             "name":"Adol Training"

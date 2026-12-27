@@ -32,7 +32,7 @@
 	  {
         "name": "East Coast Cave chest 2",
         "sections":[{
-          "access_rules": ["Archaeopteryx_Wing"]
+          "access_rules": ["Archaeopteryx_Wing, ^$isCombatLogic|Gilkyra"]
         }],
         "map_locations": [
           {
@@ -46,7 +46,7 @@
 	  {
         "name": "East Coast Cave chest 3",
         "sections":[{
-          "access_rules": ["Archaeopteryx_Wing"]
+          "access_rules": ["Archaeopteryx_Wing, ^$isCombatLogic|Gilkyra"]
         }],
         "map_locations": [
           {
